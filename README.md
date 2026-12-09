@@ -1,27 +1,36 @@
-# Hi, I'm Mohamed Jebahi
+# Hi, I'm Mohamed Jebahi 👋
 
-Computer engineering student and developer building **full-stack web apps**, **cross-platform mobile experiences**, **cloud infrastructure**, and **3D games**.
+4th-year **Computer Engineering student** at **TEK-UP University** (Tunisia), specializing in **Cloud and Infrastructure Management (CIM)**.  
+Focused on **Cloud Engineering, DevOps, and Linux**, supported by practical full-stack and AI-assisted development.
 
 ---
 
 ### Featured Projects
 
-- **[CineTrekker](https://github.com/MohamedJebahi21/cinetrekker)** — Movie & TV tracking web app built with React 19, TypeScript, Vite, and Supabase ([Live Demo](https://cinetrekker.vercel.app)).
-- **[CineTrekker Android](https://github.com/MohamedJebahi21/cinetrekker-android)** — Flutter & Dart mobile companion powered by Riverpod and Supabase.
+- **[projet-aws](https://github.com/MohamedJebahi21/projet-aws)** — 3-tier AWS cloud infrastructure for CineTrekker, provisioned with **Terraform**.
+- **[CineTrekker](https://github.com/MohamedJebahi21/cinetrekker)** — Production movie & TV tracking web app built with React 19, TypeScript, Vite, and Supabase ([Live Demo](https://cinetrekker.vercel.app)).
+- **[RAG-Chatbot-Sites-Archeologiques](https://github.com/MohamedJebahi21/RAG-Chatbot-Sites-Archeologiques)** — French-language RAG chatbot for exploring Tunisia's archaeological heritage with local AI (Python).
 - **[Exit Vector (`cube-away`)](https://github.com/MohamedJebahi21/cube-away)** — 3D arrow-removal puzzle game for Android built with Godot 4 and GDScript.
 
 ---
 
 ### Tech Stack
 
-- **Frontend & Mobile:** TypeScript, React, Vite, Flutter, Dart
-- **Backend & Data:** Supabase, Python, PHP, PostgreSQL
-- **Cloud & DevOps:** AWS, Terraform, GitHub Actions, Docker
+- **Cloud, IaC & Linux:** Linux (RHEL), AWS, Terraform, Docker, Boto3
+- **Languages & Frameworks:** Python, JavaScript, TypeScript, Java, PHP, HTML, Next.js, NestJS, React
+- **Databases:** PostgreSQL, Supabase
 - **Game Dev:** Godot 4 (GDScript)
+
+---
+
+### Currently Focusing On
+
+- Preparing for **AWS Certified Cloud Practitioner** & **AWS Solutions Architect**
+- Building hands-on infrastructure projects with **Terraform**, **AWS**, **Linux**, and **Docker**
 
 ---
 
 ### Connect
 
 - **Email:** mohamed.jebahi21@gmail.com
-- **LinkedIn:** [mohamed-jebahi-3b0bb53b2](https://www.linkedin.com/in/mohamed-jebahi-3b0bb53b2/)
+- **LinkedIn:** [MohamedJebahi](https://www.linkedin.com/in/MohamedJebahi/)
