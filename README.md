@@ -7,11 +7,9 @@ Focused on **Cloud Engineering, DevOps, and Linux**, supported by practical full
 
 ### Featured Projects
 
-- **[projet-aws](https://github.com/MohamedJebahi21/projet-aws)** — 3-tier AWS cloud infrastructure for CineTrekker, provisioned with **Terraform**.
 - **[CineTrekker](https://github.com/MohamedJebahi21/cinetrekker)** — Production movie & TV tracking web app built with React 19, TypeScript, Vite, and Supabase ([Live Demo](https://cinetrekker.vercel.app)).
-- **[RAG-Chatbot-Sites-Archeologiques](https://github.com/MohamedJebahi21/RAG-Chatbot-Sites-Archeologiques)** — French-language RAG chatbot for exploring Tunisia's archaeological heritage with local AI (Python).
-- **[Exit Vector (`cube-away`)](https://github.com/MohamedJebahi21/cube-away)** — 3D arrow-removal puzzle game for Android built with Godot 4 and GDScript.
-
+- **[CineTrekker Mobile](https://github.com/MohamedJebahi21/cinetrekker-mobile)** — Cross-platform Flutter cinema companion for Android and iOS.
+- **[Exit Vector (cube-away)](https://github.com/MohamedJebahi21/cube-away)** — 3D arrow-removal puzzle game for Android built with Godot 4 and GDScript.
 ---
 
 ### Tech Stack
